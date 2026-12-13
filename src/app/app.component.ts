@@ -31,15 +31,15 @@ export class AppComponent {
       });
   }
 
-  @HostListener('window:scroll')
-  onWindowScroll(): void {
-    const scrollTop = window.scrollY;
-    const documentHeight =
-      document.documentElement.scrollHeight - window.innerHeight;
+  // @HostListener('window:scroll')
+  // onWindowScroll(): void {
+  //   const scrollTop = window.scrollY;
+  //   const documentHeight =
+  //     document.documentElement.scrollHeight - window.innerHeight;
 
-    this.scrollProgress =
-      documentHeight > 0 ? (scrollTop / documentHeight) * 100 : 0;
-  }
+  //   this.scrollProgress =
+  //     documentHeight > 0 ? (scrollTop / documentHeight) * 100 : 0;
+  // }
 
   ngOnInit() {
     this.themeService.getTheme().subscribe((theme) => {

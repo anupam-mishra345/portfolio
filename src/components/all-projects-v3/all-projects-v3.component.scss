@@ -31,6 +31,7 @@ hr {
 }
 .main-heading-div {
   font-size: 110px;
+  font-weight: 700;
 }
 .main-heading-industry-div {
   font-size: 60px;
@@ -93,6 +94,28 @@ hr {
 .project-mobile {
   display: none;
 }
+.main-div-2 {
+  position: relative;
+  min-height: 100vh;
+  // overflow: hidden;
+}
+.portrait-bg {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-position-y: 3.6%;
+  background-size: auto 100vh;
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 1s ease-in-out;
+}
+.portrait-dark {
+  opacity: 0.5;
+}
+.portrait-light {
+  opacity: 0;
+}
 
 @keyframes scroll {
   0% {
@@ -130,11 +153,18 @@ hr {
 }
 
 @media screen and (max-width: 768px) {
+  .portrait-bg {
+    background-position: left top;
+    background-position-y: 2%;
+  }
+  .portrait-dark {
+    opacity: 0.2;
+  }
   .heading {
     font-size: 40px;
   }
   .main-heading-div {
-    font-size: 40px;
+    font-size: clamp(24px, 12.8vw, 60px);
   }
   .main-heading-industry-div {
     font-size: 40px;

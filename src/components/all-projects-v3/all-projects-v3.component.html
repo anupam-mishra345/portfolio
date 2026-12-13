@@ -1,9 +1,17 @@
-<div class="px-10 pt-[100px]">
+<div class="main-div-2 px-10 pt-[100px]">
+  <!-- NEW: portrait layer -->
+  <div
+    class="portrait-bg"
+    [ngClass]="isDarkMode ? 'portrait-dark' : 'portrait-light'"
+    style="background-image: url(assets/portrait-bg-dark.png)"
+  ></div>
   <h1
-    class="main-heading-div transition-effect"
+    class="main-heading-div pt-20 pb-10 transition-effect"
     [ngClass]="isDarkMode ? 'text-light' : 'text-dark'"
   >
-    CLIENT PROJECTS I<span class="active-text">'</span>VE WORKED ON
+    <!-- CLIENT PROJECTS I<span class="active-text">'</span>VE WORKED ON -->
+    REAL PRODUCTION, <br />
+    REAL CLIENTS
   </h1>
   <app-projects-client-v2></app-projects-client-v2>
   <hr class="px-10 mb-20" />
@@ -104,8 +112,9 @@
     class="heading transition-effect py-20"
     [ngClass]="isDarkMode ? 'text-light' : 'text-dark'"
   >
-    HERE'S WHAT <span class="active-text striked-design-text">I</span> INCLUDE
-    IN MY OWN PROJECT REPOSITORY
+    <!-- HERE'S WHAT <span class="active-text striked-design-text">I</span> INCLUDE
+    IN MY OWN PROJECT REPOSITORY -->
+    MY SIDE QUESTS
   </h2>
   <hr class="px-10 mb-20" />
   <div #projectWrapper class="project-wrapper">

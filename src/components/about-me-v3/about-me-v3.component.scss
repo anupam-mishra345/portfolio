@@ -1,7 +1,7 @@
 .heading {
   font-size: 110px;
-  font-weight: 500;
-  line-height: normal;
+  font-weight: 700;
+  // line-height: normal;
 }
 hr {
   border-width: 2px;
@@ -84,6 +84,28 @@ hr {
 iframe {
   filter: invert(1);
 }
+.main-div-2 {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+.portrait-bg {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-position-y: 1.4%;
+  background-size: auto 100vh;
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 1s ease-in-out;
+}
+.portrait-dark {
+  opacity: 0.5;
+}
+.portrait-light {
+  opacity: 0;
+}
 /* Large screens */
 @media (min-width: 1331px) {
   .img-div {
@@ -122,6 +144,13 @@ iframe {
   }
 }
 @media screen and (max-width: 768px) {
+  .portrait-bg {
+    background-position: left top;
+    background-position-y: 1%;
+  }
+  .portrait-dark {
+    opacity: 0.2;
+  }
   .heading {
     // font-size: 60px;
     font-size: clamp(24px, 14vw, 60px);

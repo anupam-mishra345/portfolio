@@ -3,17 +3,48 @@
 }
 .name {
   font-size: 110px;
-  font-weight: 500;
+  font-weight: 700;
   word-spacing: 20px;
 }
 hr {
   border-width: 2px;
   border-radius: 10px;
 }
+.main-div {
+  position: relative;
+  min-height: 100vh;
+  // overflow: hidden;
+}
+.portrait-bg {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-position-y: 1.4%;
+  background-size: auto 100vh;
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 1s ease-in-out;
+}
+.portrait-dark {
+  opacity: 0.5;
+}
+.portrait-light {
+  opacity: 0;
+}
 
 @media screen and (max-width: 768px) {
+  .portrait-bg {
+    background-position: left top;
+    background-position-y: 1%;
+  }
+  .portrait-dark {
+    opacity: 0.2;
+  }
   .name {
     // font-size: 60px;
     font-size: 14vw;
   }
 }
+
+//1272 x 668

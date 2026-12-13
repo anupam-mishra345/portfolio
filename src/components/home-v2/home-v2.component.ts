@@ -10,7 +10,10 @@ import { ThemeService } from 'src/services/theme.service';
 export class HomeV2Component {
   isDarkMode: boolean = false;
 
-  constructor(private router: Router, private themeService: ThemeService) {}
+  constructor(
+    private router: Router,
+    private themeService: ThemeService,
+  ) {}
 
   ngOnInit() {
     this.themeService.getTheme().subscribe((theme) => {

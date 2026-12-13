@@ -1,4 +1,10 @@
 <div class="main-div px-10">
+  <!-- NEW: portrait layer -->
+  <div
+    class="portrait-bg"
+    [ngClass]="isDarkMode ? 'portrait-dark' : 'portrait-light'"
+    style="background-image: url(assets/portrait-bg-dark.png)"
+  ></div>
   <div class="left-div w-full pt-[100px]">
     <h1
       class="techstack-heading-text transition-effect py-20"
@@ -13,9 +19,7 @@
       *ngFor="let techstack of techstacks; let i = index"
       class="techstack-div py-10 transition-effect"
       [ngClass]="[
-        isDarkMode
-          ? 'text-light bg-dark border-dark'
-          : 'text-dark bg-light border-light',
+        isDarkMode ? 'text-light border-dark' : 'text-dark border-light',
         i > techstacks.length - 2 ? 'no-border-bottom' : '',
       ]"
     >

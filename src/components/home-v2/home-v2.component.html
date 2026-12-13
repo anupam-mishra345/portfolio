@@ -1,4 +1,10 @@
-<div class="pt-[100px] px-10">
+<div class="main-div pt-[100px] px-10">
+  <!-- NEW: portrait layer -->
+  <div
+    class="portrait-bg"
+    [ngClass]="isDarkMode ? 'portrait-dark' : 'portrait-light'"
+    style="background-image: url(assets/portrait-bg-dark.png)"
+  ></div>
   <h1
     class="name transition-effect py-20"
     [ngClass]="isDarkMode ? 'text-light' : 'text-dark'"

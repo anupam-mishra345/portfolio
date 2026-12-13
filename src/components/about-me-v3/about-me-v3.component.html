@@ -1,10 +1,20 @@
-<div class="py-10" [ngClass]="isDarkMode ? 'text-light' : 'text-dark'">
+<div
+  class="main-div-2 pt-[100px]"
+  [ngClass]="isDarkMode ? 'text-light' : 'text-dark'"
+>
+  <!-- NEW: portrait layer -->
+  <div
+    class="portrait-bg"
+    [ngClass]="isDarkMode ? 'portrait-dark' : 'portrait-light'"
+    style="background-image: url(assets/portrait-bg-dark.png)"
+  ></div>
   <h1
-    class="heading transition-effect pt-20 mx-10"
+    class="heading transition-effect py-20 mx-10"
     [ngClass]="isDarkMode ? 'text-light' : 'text-dark'"
   >
-    FROM FRONTEND TO BACKEND<span class="active-text">:</span> CREATING DYNAMIC
-    DIGITAL SOLUTIONS
+    <!-- FROM FRONTEND TO BACKEND<span class="active-text">:</span> CREATING DYNAMIC
+    DIGITAL SOLUTIONS -->
+    FRONTEND-BACKEND, AND IN BETWEEN
   </h1>
   <hr class="mx-10 my-20" />
   <div class="full-stack-text flex justify-between mx-10 transition-effect">
